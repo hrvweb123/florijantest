@@ -1,0 +1,105 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .site { font-family: 'Lato', sans-serif; color: var(--color-text-primary); }
+  .hero { background: #f7f0e8; border-radius: var(--border-radius-lg); padding: 3rem 2rem; text-align: center; margin-bottom: 2rem; position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; top: -40px; left: -40px; width: 200px; height: 200px; border-radius: 50%; background: #e8d9c4; opacity: 0.5; }
+  .hero::after { content: ''; position: absolute; bottom: -30px; right: -30px; width: 160px; height: 160px; border-radius: 50%; background: #e8d9c4; opacity: 0.4; }
+  .hero-title { font-family: 'Playfair Display', serif; font-size: 52px; font-weight: 700; color: #3d2b1f; letter-spacing: -1px; position: relative; z-index: 1; }
+  .hero-sub { font-size: 16px; font-weight: 300; color: #7a5c48; margin-top: 0.75rem; letter-spacing: 2px; text-transform: uppercase; position: relative; z-index: 1; }
+  .mouse-big { font-size: 80px; display: block; margin-bottom: 1rem; position: relative; z-index: 1; }
+  .nav { display: flex; gap: 2rem; justify-content: center; margin-bottom: 2rem; padding: 1rem 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .nav a { font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-text-secondary); text-decoration: none; cursor: pointer; }
+  .nav a:hover { color: var(--color-text-primary); }
+  .section-title { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 400; color: var(--color-text-primary); margin-bottom: 1.5rem; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 2.5rem; }
+  .card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1.25rem; }
+  .card-emoji { font-size: 28px; margin-bottom: 0.75rem; display: block; }
+  .card-name { font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 700; color: var(--color-text-primary); margin-bottom: 0.25rem; }
+  .card-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #b07d5a; background: #f7f0e8; padding: 2px 8px; border-radius: 20px; display: inline-block; margin-bottom: 0.5rem; }
+  .card-desc { font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; }
+  .fact-box { background: #f7f0e8; border-radius: var(--border-radius-lg); padding: 1.5rem 2rem; margin-bottom: 2.5rem; display: flex; align-items: flex-start; gap: 1rem; }
+  .fact-icon { font-size: 32px; flex-shrink: 0; }
+  .fact-text { font-family: 'Playfair Display', serif; font-size: 18px; font-style: italic; color: #3d2b1f; line-height: 1.6; }
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 2.5rem; }
+  .gal-item { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1.5rem; text-align: center; font-size: 42px; }
+  .footer { border-top: 0.5px solid var(--color-border-tertiary); padding-top: 1.5rem; text-align: center; font-size: 12px; color: var(--color-text-secondary); letter-spacing: 1px; }
+  .badge { display: inline-block; font-size: 11px; padding: 3px 10px; border-radius: 20px; margin-right: 6px; margin-bottom: 4px; }
+  .badge-warm { background: #faeeda; color: #854f0b; }
+  .badge-cool { background: #e1f5ee; color: #0f6e56; }
+  .badge-rosy { background: #fbeaf0; color: #993556; }
+</style>
+
+<div class="site">
+  <nav class="nav">
+    <a>Species</a>
+    <a>Fun Facts</a>
+    <a>Gallery</a>
+    <a>Adopt</a>
+  </nav>
+
+  <div class="hero">
+    <span class="mouse-big">🐭</span>
+    <h1 class="hero-title">MouseWorld</h1>
+    <p class="hero-sub">The finest destination for mouse enthusiasts</p>
+  </div>
+
+  <p class="section-title">Meet the Species</p>
+  <div class="cards">
+    <div class="card">
+      <span class="card-emoji">🐭</span>
+      <span class="card-tag">House mouse</span>
+      <p class="card-name">Mus musculus</p>
+      <p class="card-desc">The classic companion. Clever, curious, and always looking for crumbs. Found on every continent except Antarctica.</p>
+    </div>
+    <div class="card">
+      <span class="card-emoji">🌾</span>
+      <span class="card-tag">Field mouse</span>
+      <p class="card-name">Apodemus sylvaticus</p>
+      <p class="card-desc">A woodland wanderer with big eyes built for nighttime adventures. Loves seeds, berries, and moonlit meadows.</p>
+    </div>
+    <div class="card">
+      <span class="card-emoji">❄️</span>
+      <span class="card-tag">Deer mouse</span>
+      <p class="card-name">Peromyscus maniculatus</p>
+      <p class="card-desc">North America's most widespread native mouse. Known for two-toned fur and an impressive memory for hiding food.</p>
+    </div>
+    <div class="card">
+      <span class="card-emoji">🌵</span>
+      <span class="card-tag">Pocket mouse</span>
+      <p class="card-name">Chaetodipus intermedius</p>
+      <p class="card-desc">Desert survivalist with fur-lined cheek pouches for carrying seeds. Hops like a tiny kangaroo when in a hurry.</p>
+    </div>
+  </div>
+
+  <div class="fact-box">
+    <span class="fact-icon">🧀</span>
+    <p class="fact-text">"Mice don't actually prefer cheese — they strongly prefer sweet foods like fruit and berries. The cheese myth was popularised by cartoons, not by mice themselves."</p>
+  </div>
+
+  <p class="section-title">Quick facts</p>
+  <div style="margin-bottom: 2rem; line-height: 2.2;">
+    <span class="badge badge-warm">Heart beats 600x/min</span>
+    <span class="badge badge-cool">Teeth never stop growing</span>
+    <span class="badge badge-rosy">Can squeeze through a 6mm gap</span>
+    <span class="badge badge-warm">Excellent climbers</span>
+    <span class="badge badge-cool">Whiskers detect air currents</span>
+    <span class="badge badge-rosy">Highly social creatures</span>
+    <span class="badge badge-warm">Sleep ~12 hours a day</span>
+    <span class="badge badge-cool">Excellent swimmers</span>
+    <span class="badge badge-rosy">Communicate via ultrasound</span>
+  </div>
+
+  <p class="section-title">Gallery</p>
+  <div class="gallery">
+    <div class="gal-item">🐭</div>
+    <div class="gal-item">🐭</div>
+    <div class="gal-item">🐭</div>
+    <div class="gal-item">🌿</div>
+    <div class="gal-item">🧀</div>
+    <div class="gal-item">🌰</div>
+  </div>
+
+  <div class="footer">© 2026 MouseWorld · Celebrating Tiny Creatures Everywhere</div>
+</div>
